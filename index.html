@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow AutoGen — Queue &amp; File Organizer for Google Flow</title>
+    <meta
+      name="description"
+      content="Flow AutoGen is a Chrome browser productivity extension for managing prompt queues, character mentions, and folder-sorted downloads on your own Google Flow account. Free 10 prompts/day or $2/month unlimited."
+    />
+    <meta property="og:title" content="Flow AutoGen — Queue &amp; File Organizer for Google Flow" />
+    <meta
+      property="og:description"
+      content="Normal & Agent modes, @character mentions, flexible download controls, 44 languages, and Dark/Light theme. Free 10 prompts/day or $2/month unlimited."
+    />
+    <link rel="icon" type="image/png" href="icon128.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">Flow AutoGen</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header-action">
+          <a href="pricing.html" class="btn btn-primary" data-open-subscribe data-plan="pro">Get Pro</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            data-menu-toggle
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" data-mobile-drawer>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="meta-line">
+              <span>Chrome Extension</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Free 10 prompts/day</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="tabular-nums">Pro $2 / month</span>
+            </div>
+
+            <h1>Organize prompt queues and sort every download automatically</h1>
+
+            <p class="hero-lead">
+              Flow AutoGen is a Chrome workflow extension for creators using their own Google Flow
+              accounts. Run Image and Video prompts in Normal or Agent mode, mention characters with
+              <code>@name</code>, customize every queue, and save results into structured folders.
+            </p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-open-subscribe data-plan="pro">
+                Go Unlimited — $2 / month
+              </button>
+              <a href="pricing.html" class="btn btn-secondary btn-lg">Compare Free &amp; Pro</a>
+            </div>
+
+            <p class="hero-note">
+              Independent productivity software — not affiliated with or endorsed by Google. Requires
+              your own Google Flow account. We do not host AI models or sell generation credits.
+            </p>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="hero.jpg"
+              alt="Minimalist dark studio display showing neatly aligned translucent folders symbolizing organized batch queues"
+              referrerpolicy="no-referrer"
+            />
+            <div class="hero-media-fallback" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" />
+              </svg>
+              <span>Organized batch workflow queues</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interface Showcase -->
+      <section class="section" id="screenshots">
+        <div class="container">
+          <div class="section-header">
+            <h2>Inside the extension</h2>
+            <p>
+              Real screenshots of Flow AutoGen inside Chrome. Click any screen to view it full size.
+            </p>
+          </div>
+
+          <div class="shots-grid">
+            <figure class="shot-card">
+              <button
+                type="button"
+                class="shot-trigger"
+                data-shot-src="shot-normal-options.png"
+                data-shot-alt="Flow AutoGen Normal tab showing Image mode, model selector, output count, thinking level, and 14 aspect ratio buttons"
+                data-shot-caption="Normal Mode — Image & Video options and 14 aspect ratios"
+              >
+                <img
+                  src="shot-normal-options.png"
+                  alt="Flow AutoGen Normal tab showing Image mode, output count, and 14 aspect ratios"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <strong>01. Normal Mode Setup</strong>
+                <span>Pick Image or Video, model, outputs, and all 14 aspect ratios in seconds.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="shot-card">
+              <button
+                type="button"
+                class="shot-trigger"
+                data-shot-src="shot-normal-queue.png"
+                data-shot-alt="Flow AutoGen Normal tab showing resolution, file naming, download folder, .txt prompt upload, and queue controls"
+                data-shot-caption="Normal Mode — Download count, file naming, folders & .txt upload"
+              >
+                <img
+                  src="shot-normal-queue.png"
+                  alt="Flow AutoGen Normal tab showing download folder routing, sequential naming, and .txt prompt upload"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <strong>02. Download &amp; Naming Rules</strong>
+                <span>Choose how many results to save, naming style, folder path, and <code>.txt</code> import.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="shot-card">
+              <button
+                type="button"
+                class="shot-trigger"
+                data-shot-src="shot-agent-queue.png"
+                data-shot-alt="Flow AutoGen Agent tab showing instructions, Add to Queue, resolution, image format, queue numbering, and folder routing"
+                data-shot-caption="Agent Mode — Instructions, numbering & separate folders per queue"
+              >
+                <img
+                  src="shot-agent-queue.png"
+                  alt="Flow AutoGen Agent tab showing shared instructions, queue numbering, and download folder options"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <strong>03. Agent Mode Queues</strong>
+                <span>Keep numbering continuous or restart per queue, with separate subfolders if needed.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="shot-card">
+              <button
+                type="button"
+                class="shot-trigger"
+                data-shot-src="shot-settings.png"
+                data-shot-alt="Flow AutoGen Settings tab showing language selector, auto-download, auto-retry, download folder, upload cache reset, cooldown delay, and timeout buffer"
+                data-shot-caption="Settings — 44 languages, dark/light theme, auto-download & retry"
+              >
+                <img
+                  src="shot-settings.png"
+                  alt="Flow AutoGen Settings tab showing language, auto-download, auto-retry, upload cache reset, cooldown, and timeout controls"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <strong>04. Languages &amp; Controls</strong>
+                <span>44 languages, dark/light mode, auto-download toggle, retry, cache reset, and timing.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features — Simple, straightforward & logically ordered -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header">
+            <h2>Everything included in Flow AutoGen</h2>
+            <p>
+              Designed to stay simple and fast: set your options once, queue your prompts, and let
+              every file land in the right folder in order.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card">
+              <span class="bento-index">01</span>
+              <h3>Normal Mode (Image &amp; Video)</h3>
+              <p>
+                Run queued Image and Video prompts step by step with clean start, pause, resume, and
+                <code>.txt</code> batch import controls.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">02</span>
+              <h3>Agent Mode (Image &amp; Video)</h3>
+              <p>
+                Queue multi-prompt Agent batches for both Image and Video with shared instructions and
+                automatic splitting into manageable queues.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">03</span>
+              <h3>Character &amp; Asset Mentions</h3>
+              <p>
+                Reference uploaded files or existing Google Flow characters anywhere in your prompts
+                using simple <code>@name</code> mentions.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">04</span>
+              <h3>Easy Image &amp; Video Settings</h3>
+              <p>
+                Configure model, aspect ratio, output count, resolution, and video duration clearly—and
+                keep settings independent per queue.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">05</span>
+              <h3>Flexible Download Count</h3>
+              <p>
+                Choose to save 1, 2, 3, or all generated results per prompt—or turn auto-download off
+                when you only want to run prompts.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">06</span>
+              <h3>File Naming &amp; Formats</h3>
+              <p>
+                Save files with sequential numbered names or prompt-based names and choose your
+                preferred output format (PNG, WebP, JPG, SVG, or original).
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">07</span>
+              <h3>Separate Folders &amp; Queue Numbering</h3>
+              <p>
+                Send every queue into its own subfolder, and in Agent mode choose continuous numbering
+                across queues or restart numbering for each queue.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">08</span>
+              <h3>In-Sequence Runs &amp; Retry Failed</h3>
+              <p>
+                Prompts stay strictly in order, and failed items can be retried cleanly in sequence
+                without repeating completed work.
+              </p>
+            </article>
+
+            <article class="bento-card">
+              <span class="bento-index">09</span>
+              <h3>44 Languages &amp; Dark / Light Mode</h3>
+              <p>
+                Use the entire extension in any of 44 languages and switch between Dark and Light
+                themes anytime with one click.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free vs Pro Pricing -->
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <h2>Start free, upgrade for unlimited prompts</h2>
+            <p>
+              Try Flow AutoGen with 10 free prompts every day. Upgrade to Pro for $2/month to remove
+              the daily limit completely.
+            </p>
+          </div>
+
+          <div class="plans-grid">
+            <div class="plan-card">
+              <h3 class="pricing-name">Free</h3>
+              <div class="pricing-price">
+                <span class="pricing-amount tabular-nums">$0</span>
+                <span class="pricing-period">/ month</span>
+              </div>
+              <p class="pricing-sub">10 prompts per day across Normal &amp; Agent modes</p>
+
+              <ul class="pricing-list">
+                <li><strong>10 prompts per day</strong> (counted by individual prompts, not queues)</li>
+                <li>Works in Normal mode, Agent mode, or both combined</li>
+                <li>Image &amp; Video workflows with <code>@character</code> mentions</li>
+                <li>Folder routing, file naming &amp; flexible download count</li>
+                <li>44 languages &amp; Dark / Light mode</li>
+              </ul>
+
+              <button type="button" class="btn btn-secondary btn-lg" data-open-subscribe data-plan="free">
+                Use Free Plan
+              </button>
+            </div>
+
+            <div class="plan-card is-featured">
+              <h3 class="pricing-name">Flow AutoGen Pro</h3>
+              <div class="pricing-price">
+                <span class="pricing-amount tabular-nums">$2</span>
+                <span class="pricing-period">USD / month</span>
+              </div>
+              <p class="pricing-sub">Unlimited prompts · Cancel anytime · Taxes shown at checkout</p>
+
+              <ul class="pricing-list">
+                <li><strong>Unlimited prompts per day</strong> with no daily cap</li>
+                <li>Full Normal mode &amp; Agent mode (Image &amp; Video)</li>
+                <li>All settings, <code>@character</code> mentions &amp; <code>.txt</code> batch import</li>
+                <li>Flexible download count (1, 2, 3, all, or none) &amp; formats</li>
+                <li>Separate folders per queue &amp; restart numbering in Agent mode</li>
+                <li>In-sequence Retry Failed, 44 languages &amp; Dark / Light mode</li>
+                <li>Ongoing updates &amp; email support at mojilittle4@gmail.com</li>
+              </ul>
+
+              <button type="button" class="btn btn-primary btn-lg" data-open-subscribe data-plan="pro">
+                Go Unlimited — $2 / month
+              </button>
+            </div>
+          </div>
+
+          <div class="plan-note-row">
+            <div>
+              <h3>How the 10-prompt limit works</h3>
+              <p>
+                The Free plan counts individual prompts—not queues. For example, running 1 queue with
+                10 prompts (or 6 in Normal mode and 4 in Agent mode) uses your 10 free prompts for the
+                day. Pro removes this limit completely.
+              </p>
+            </div>
+            <div>
+              <h3>Secure billing via Paddle</h3>
+              <p>
+                Paid orders are handled by <strong>Paddle.com</strong> as our Merchant of Record,
+                managing taxes, invoices, cancellations, and refunds. Review our
+                <a href="refund.html">Refund Policy</a> anytime.
+              </p>
+            </div>
+            <div>
+              <h3>Local-first privacy</h3>
+              <p>
+                Your queues, preferences, and downloaded files stay locally in your Chrome browser.
+                Requires your own Google Flow account. See our <a href="privacy.html">Privacy Policy</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <h2>Frequently asked questions</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>How is the Free plan's 10 prompts per day counted?</summary>
+              <div class="faq-answer">
+                Every prompt you run counts as 1 prompt toward the 10-per-day Free limit—whether it is
+                in Normal mode, Agent mode, or split between both. Upgrading to Pro ($2/month) removes
+                the limit so you can run unlimited prompts every day.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Does the $2/month subscription include Google Flow credits?</summary>
+              <div class="faq-answer">
+                No. Flow AutoGen is a browser productivity extension that organizes queues and
+                downloads inside your existing Chrome session. You need your own Google Flow account,
+                and any platform credits or limits remain governed by Google.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is Flow AutoGen affiliated with Google?</summary>
+              <div class="faq-answer">
+                No. Flow AutoGen is an independent software product developed and supported separately.
+                It is not affiliated with, sponsored by, or endorsed by Google LLC.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I cancel or request a refund?</summary>
+              <div class="faq-answer">
+                Yes. Because Paddle.com is our Merchant of Record, you can cancel future renewals or
+                request a refund directly through <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">Paddle.net</a>,
+                via the link on your Paddle receipt, or by emailing
+                <a href="mailto:mojilittle4@gmail.com">mojilittle4@gmail.com</a>. See our
+                <a href="refund.html">Refund Policy</a> for full details.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Where are my prompts and downloaded files stored?</summary>
+              <div class="faq-answer">
+                Everything runs locally in your Chrome browser. Queues and preferences stay in local
+                Chrome storage, and completed files download straight to the folders you choose on your
+                computer.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">Flow AutoGen</a>
+            <p>
+              Independent Chrome workflow extension for organized prompt queues and folder-sorted
+              downloads. Not affiliated with Google LLC.
+            </p>
+          </div>
+
+          <div class="footer-cols">
+            <div class="footer-col">
+              <h4>Product</h4>
+              <a href="index.html#features">Features</a>
+              <a href="index.html#screenshots">Screenshots</a>
+              <a href="pricing.html">Pricing</a>
+              <a href="index.html#faq">FAQ</a>
+            </div>
+
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <a href="terms.html">Terms of Service</a>
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="refund.html">Refund Policy</a>
+            </div>
+
+            <div class="footer-col">
+              <h4>Support</h4>
+              <a href="mailto:mojilittle4@gmail.com">mojilittle4@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Flow AutoGen. All rights reserved.</span>
+          <span>Payments processed by Paddle.com as Merchant of Record.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Plan dialog -->
+    <div
+      id="subscribe-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="subscribe-modal-title"
+    >
+      <div class="modal-panel">
+        <h3 id="subscribe-modal-title">Flow AutoGen Pro</h3>
+        <p id="subscribe-modal-desc">
+          Unlimited prompts per day across Normal and Agent modes, billed monthly through Paddle.com.
+          Online checkout is launching soon—email us anytime for launch updates or questions.
+        </p>
+
+        <div class="modal-summary">
+          <span id="subscribe-modal-plan">Unlimited prompts · Monthly</span>
+          <strong id="subscribe-modal-price" class="tabular-nums">$2.00 USD / mo</strong>
+        </div>
+
+        <div class="modal-actions">
+          <a href="mailto:mojilittle4@gmail.com?subject=Flow%20AutoGen%20Question" class="btn btn-primary">
+            Email Support
+          </a>
+          <button type="button" class="btn btn-secondary" data-close-subscribe>Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Screenshot lightbox -->
+    <div
+      id="shot-lightbox"
+      class="lightbox-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-label="Extension screenshot preview"
+    >
+      <div class="lightbox-panel">
+        <div class="lightbox-bar">
+          <span id="shot-lightbox-caption" class="lightbox-caption"></span>
+          <button type="button" class="btn btn-secondary" data-close-lightbox>Close</button>
+        </div>
+        <img id="shot-lightbox-img" src="" alt="" />
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
